@@ -9,14 +9,19 @@
 <body>
     <div class="main">
         <div class="form">
-            <h1>test</h1>
-            <p>Loan amount $ </p>
-            <input type="number" required>
-            <p>Interest rate %</p>
-            <input type="number" required>
-            <p>Months to pay</p>
-            <input type="number" required>
+            <h1>Loan Calculate</h1>
+            <p>Loan amount $ 
+                <input type="number" onchange="calculateLoan()" id="Loan-amount" value="10000">
+            </p>
+            <p>Interest rate %
+                <input type="number" onchange="calculateLoan()" id="Interest-rate" value="5">
+            </p>
+            <p>Months to pay
+                <input type="number" onchange="calculateLoan()" id="Months-pay" value="12">
+            </p>
+            <span>result payment : <span id="result-pay"></span> / Month </span>
         </div>
     </div>
+    <script src="index.js"></script>
 </body>
 </html>
